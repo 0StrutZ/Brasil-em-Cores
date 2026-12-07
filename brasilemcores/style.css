@@ -1,0 +1,568 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f1e8;
+    color: #17231f;
+}
+
+header {
+    min-height: 90vh;
+    background: #103d30;
+    color: white;
+}
+
+nav {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    padding: 25px 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    font-size: 28px;
+}
+
+nav h2 span {
+    color: #f2c94c;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #f2c94c;
+}
+
+.inicio {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 100px auto;
+}
+
+.inicio > p:first-child {
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.inicio h1 {
+    font-family: Georgia, serif;
+    font-size: 100px;
+    line-height: .9;
+
+    margin: 20px 0;
+}
+
+.inicio h1 span {
+    color: #f2c94c;
+}
+
+.inicio > p:nth-child(3) {
+    max-width: 550px;
+    font-size: 18px;
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #f2c94c;
+    color: #17231f;
+
+    padding: 14px 25px;
+
+    font-weight: bold;
+    text-decoration: none;
+
+    cursor: pointer;
+}
+
+.botao:hover {
+    transform: translateY(-2px);
+}
+
+
+/* INTRODUÇÃO */
+
+.introducao {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: auto;
+    padding: 100px 0;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+
+    align-items: end;
+}
+
+.titulo-pequeno {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+.introducao h2,
+.titulo-secao h2 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    line-height: 1;
+}
+
+.introducao > p {
+    color: #59635d;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* SEÇÕES */
+
+.secao {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 100px 0;
+
+    border-top: 1px solid #d8d2c7;
+}
+
+.titulo-secao {
+    margin-bottom: 50px;
+}
+
+.titulo-secao > p:last-child {
+    margin-top: 15px;
+    color: #657069;
+}
+
+
+/* MAPA */
+
+.mapa-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 40px;
+
+    align-items: center;
+}
+
+.mapa {
+    height: 550px;
+
+    background: white;
+
+    border-radius: 30px;
+
+    box-shadow: 0 15px 40px #00000015;
+
+    position: relative;
+}
+
+
+/*
+    O mapa é representado de forma simplificada
+    para facilitar a implementação em HTML/CSS.
+*/
+
+.regiao {
+    position: absolute;
+
+    border: 3px solid white;
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .2s;
+
+    border-radius: 15px;
+}
+
+.regiao:hover {
+    transform: scale(1.05);
+    filter: brightness(.9);
+}
+
+.norte {
+    width: 60%;
+    height: 25%;
+
+    left: 20%;
+    top: 10%;
+
+    background: #65a87f;
+}
+
+.nordeste {
+    width: 30%;
+    height: 25%;
+
+    right: 5%;
+    top: 25%;
+
+    background: #e3b74d;
+}
+
+.centro {
+    width: 35%;
+    height: 25%;
+
+    left: 32%;
+    top: 35%;
+
+    background: #d58342;
+}
+
+.sudeste {
+    width: 35%;
+    height: 20%;
+
+    right: 15%;
+    top: 55%;
+
+    background: #bd594a;
+}
+
+.sul {
+    width: 35%;
+    height: 18%;
+
+    left: 32%;
+    bottom: 10%;
+
+    background: #668cab;
+}
+
+.informacao {
+    min-height: 400px;
+
+    background: #103d30;
+    color: white;
+
+    border-radius: 30px;
+
+    padding: 45px;
+}
+
+.informacao #icone {
+    font-size: 50px;
+}
+
+#nomeRegiao {
+    color: #f2c94c;
+
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    margin-top: 15px;
+}
+
+.informacao h2 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+
+    margin: 15px 0;
+}
+
+.informacao > p:not(#nomeRegiao) {
+    color: #d5ded9;
+    line-height: 1.6;
+}
+
+#tags {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-top: 25px;
+}
+
+#tags span {
+    border: 1px solid #ffffff44;
+
+    border-radius: 20px;
+
+    padding: 6px 12px;
+
+    font-size: 12px;
+}
+
+
+/* CARDS */
+
+.cards {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.card {
+    background: white;
+
+    padding: 30px;
+
+    min-height: 230px;
+
+    border-radius: 20px;
+
+    border: 1px solid #ddd6ca;
+
+    transition: .2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 35px #00000012;
+}
+
+.card > div {
+    font-size: 35px;
+
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 22px;
+
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #606963;
+
+    line-height: 1.5;
+}
+
+.card strong {
+    display: block;
+
+    margin-top: 20px;
+
+    color: #17634d;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+}
+
+
+/* QUIZ */
+
+.quiz {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 50px auto 100px;
+
+    background: #e9dfca;
+
+    padding: 70px;
+
+    border-radius: 30px;
+}
+
+.quiz h2 {
+    font-family: Georgia, serif;
+
+    font-size: 50px;
+
+    max-width: 700px;
+
+    margin-bottom: 15px;
+}
+
+.quiz > p:not(.titulo-pequeno) {
+    margin-bottom: 25px;
+    color: #59635d;
+}
+
+.quiz-area {
+    margin-top: 40px;
+
+    max-width: 800px;
+}
+
+#numeroPergunta {
+    color: #17634d;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+#pergunta {
+    font-size: 25px;
+
+    margin-bottom: 20px;
+}
+
+#respostas {
+    display: grid;
+    gap: 10px;
+}
+
+.resposta {
+    background: white;
+
+    border: 2px solid transparent;
+
+    border-radius: 12px;
+
+    padding: 15px;
+
+    text-align: left;
+
+    cursor: pointer;
+}
+
+.resposta:hover {
+    border-color: #17634d;
+}
+
+.correta {
+    background: #ccebd9;
+    border-color: #31865f;
+}
+
+.errada {
+    background: #f0d0cb;
+    border-color: #b94b3b;
+}
+
+#proxima {
+    margin-top: 20px;
+}
+
+.escondido {
+    display: none;
+}
+
+.resultado {
+    font-size: 22px;
+
+    font-weight: bold;
+
+    margin-top: 30px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #103d30;
+
+    color: white;
+
+    padding: 40px 5%;
+
+    display: flex;
+
+    justify-content: space-between;
+}
+
+footer p {
+    color: #b7c4be;
+
+    margin-top: 5px;
+}
+
+
+/* RESPONSIVO */
+
+@media (max-width: 800px) {
+
+    .menu {
+        display: none;
+    }
+
+    .inicio h1 {
+        font-size: 65px;
+    }
+
+    .introducao,
+    .mapa-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .quiz {
+        padding: 40px 25px;
+    }
+
+    .quiz h2 {
+        font-size: 38px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .inicio h1 {
+        font-size: 55px;
+    }
+
+    .introducao h2,
+    .titulo-secao h2 {
+        font-size: 40px;
+    }
+
+    .mapa {
+        height: 450px;
+    }
+
+    .informacao {
+        padding: 30px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
